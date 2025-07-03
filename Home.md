@@ -10,9 +10,13 @@ https://playfootball.games/ 는 축구 선수들에 관한 다양한 퀴즈를 �
 
 퀴즈의 종류는 다음과 같습니다.
 
- Who Are You?
- I Got You!
- What is Team?
- Piece Of Puzzle
+[Who Are You?](https://github.com/JEONTAK/progamerquiz/wiki/Who-Are-You%3F)
+
+[I Got You!](https://github.com/JEONTAK/progamerquiz/wiki/I-Got-You!)
+
+[What is Team?](https://github.com/JEONTAK/progamerquiz/wiki/Which-Is-Team%3F)
+
+[Piece Of Puzzle](https://github.com/JEONTAK/progamerquiz/wiki/Piece-Of-Puzzle)
+
 
 각 퀴즈는 해당 퀴즈의 Wiki를 보시면 되겠습니다.
