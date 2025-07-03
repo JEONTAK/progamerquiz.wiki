@@ -22,3 +22,11 @@
 나이, 우승횟수에는 상향/하향 화살표 힌트가 추가로 제공됩니다.
 
 주어지는 힌트를 활용하여 정답 프로게이머를 맞추는 퀴즈입니다.
+
+### 플레이 예시
+
+답안 입력(오답)
+<img width="1710" alt="3  WhoAreYou 추측한 답안 입력" src="https://github.com/user-attachments/assets/c3145162-aee7-4f89-b5dc-4c25d6df76a1" />
+
+답안 입력(정답)
+<img width="1710" alt="5  정답 맞출 경우" src="https://github.com/user-attachments/assets/88023768-6c5b-45b7-a874-2f1492e71873" />
